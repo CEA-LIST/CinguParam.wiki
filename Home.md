@@ -6,7 +6,7 @@ It also propose to estimate the security level of a parameter set.
 Parameter sets are stored in xml files.
 
 
-## databaseParam
+### databaseParam
 # How to read filename?
 
 Filename contain four input parameters.
@@ -38,7 +38,7 @@ Filename contain four input parameters.
 * Other input parameters have default value given in the script genParam.sage. 
 
 
-## estimateParam
+### estimateParam
 
 # Tools:
 
@@ -74,7 +74,7 @@ Usage:
 bash sortAttack.sh
 ```
 
-## generateParam
+### generateParam
 
 # Tools:
 
@@ -118,7 +118,7 @@ Note that cron requires that each entry in a crontab end in a newline character.
 0 10 * * 6 bash [REPOSITORY DIRECTORY]/generateParam/automatizeUpdate.sh
 ```
 
-## securityEstimation
+### securityEstimation
 
 # File A:  <commit-id>_estimate_lwe
 
