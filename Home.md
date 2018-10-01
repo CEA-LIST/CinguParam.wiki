@@ -29,7 +29,7 @@ Filename contain four input parameters.
 * BKZ reduction model cost 
 * HEAD commit ID 
 * Pathname is in the directory databaseParam/\<commit_id\>
-* Filename is <mult_depth>_<bkz_cost_model>_<approx_secu>.xml
+* Filename is \<mult_depth\>_\<bkz_cost_model\>_\<approx_secu\>.xml
 
 ### Example:
 
