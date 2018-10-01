@@ -131,10 +131,10 @@ Note that cron requires that each entry in a crontab end in a newline character.
 
 # securityEstimation
 
-## File A:  <commit-id>_estimate_lwe
+## File A:  \<commit-id\>\_estimate\_lwe
 
 ### Description
-File A contains the estimation cost by lwe-estimator (source: https://bitbucket.org/malb/lwe-estimator) for different attacks against each parameter set in the directory xml/<commit-id>.
+File A contains the estimation cost by lwe-estimator (source: https://bitbucket.org/malb/lwe-estimator) for different attacks against each parameter set in the directory xml/\<commit-id\>.
 
 More precisely, the results concern three attacks : 
 -primal_usvp
@@ -151,13 +151,13 @@ $ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | 
 $ g++ -fopenmp -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ../security_estimation/${commit_id}_estimate_lwe
 ```
 
-## File B: <commit-id>_sorted_attack_cost
+## File B: \<commit-id\>\_sorted\_attack\_cost
 
 ### Description
 
 File B contains the attack cost
 -sorted by number of bits of security, into ascending order
--for each parameter set in the directory xml/<commit-id>.
+-for each parameter set in the directory xml/\<commit-id\>.
 
 ### How to get it?
 
