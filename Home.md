@@ -72,7 +72,7 @@ Output directory: securityEstimation
 
 Usage:
 
-* 
+
 ```sh
 $ bash sortAttack.sh
 ```
