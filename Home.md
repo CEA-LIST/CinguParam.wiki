@@ -1,5 +1,19 @@
-# Cingulata #
-Cingulata (pronounced "tchingulata") is a open-source compiler toolchain and runtime environnement (RTE) for running C++ programs over encrypted data by means of Fully Homomorphic Encryption (FHE) techniques. It is (so far) primarily developed by [CEA LIST](http://www-list.cea.fr/en/) but its development is open to community contributors.
+# CinguParam #
+CinguParam proposes to generate and store parameter sets for homomorphic encryption.
+
+It also propose to estimate the security level of a parameter set.
+
+Parameter sets are stored in xml files.
+
+
+
+
+
+
+
+
+
+(pronounced "tchingulata") is a open-source compiler toolchain and runtime environnement (RTE) for running C++ programs over encrypted data by means of Fully Homomorphic Encryption (FHE) techniques. It is (so far) primarily developed by [CEA LIST](http://www-list.cea.fr/en/) but its development is open to community contributors.
 
 Formerly known as Armadillo, Cingulata provides some very nice features for harnessing the power of FHE computations:
 
