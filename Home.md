@@ -9,7 +9,7 @@ Additionally, CinguParam contains a hardcoded database of parameters for Brakers
 
 The parameter sets generated with CinguParam can be used in [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques. 
 
-The lwe-estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
+The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
 The repository contains four directories, described below:
 * databaseParam
