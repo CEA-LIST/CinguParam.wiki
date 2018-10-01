@@ -9,6 +9,12 @@ Additionally, it contains a hardcoded database of parameters for Brakerski/Fan-V
 
 The lwe-estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
+The repository contains four directories, described below:
+* databaseParam
+* estimateParam
+* generateParam
+* securityEstimation
+
 # databaseParam
 ## How to read filename?
 
