@@ -5,6 +5,9 @@ It also propose to estimate the security level of a parameter set contained in a
 
 The security level is estimated against LWE attacks using the [lwe-estimator](https://bitbucket.org/malb/lwe-estimator). 
 
+Additionally, it contains a hardcoded database of parameters for Brakerski/Fan-Vercauteren leveled homomorphic cryptosystem using the last commit of lwe-estimator. 
+
+The lwe-estimator is regularly updated, also we propose a script to automatize update of parameters. 
 
 # databaseParam
 ## How to read filename?
