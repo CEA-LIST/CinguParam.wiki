@@ -57,8 +57,8 @@ Output directory: securityEstimation
 Usage:
 
 ```sh
-commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-g++ -fopenmp  -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ../databaseParam/check/${commit_id}_estimate_lwe
+$ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
+$ g++ -fopenmp  -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ../databaseParam/check/${commit_id}_estimate_lwe
 ```
 
 ### sortAttack
@@ -71,7 +71,7 @@ Usage:
 
 * 
 ```sh
-bash sortAttack.sh
+$ bash sortAttack.sh
 ```
 
 # generateParam
@@ -93,7 +93,7 @@ Output directory: databaseParam
 Usage:
 
 ```sh
-g++ -fopenmp -o updateParam updateParam.cpp && ./updateParam -lboost_system -lboost_filesystem
+$ g++ -fopenmp -o updateParam updateParam.cpp && ./updateParam -lboost_system -lboost_filesystem
 ```
 
 
@@ -106,9 +106,9 @@ Requirement : activate and enable cron service, edit crontab
 Usage:
 
 ```sh
-sudo systemctl enable --now cronie # (on ArchLinux)
-sudo systemctl enable --now cron # (on Debian, Ubuntu)
-crontab -e # This command permits to edit crontab. An example is given below.
+$ sudo systemctl enable --now cronie # (on ArchLinux)
+$ sudo systemctl enable --now cron # (on Debian, Ubuntu)
+$ crontab -e # This command permits to edit crontab. An example is given below.
 ```
 
 Example:
@@ -135,9 +135,9 @@ It is in raw format and we use it to obtain File B.
 ### How to get it?
 * 
 ```sh
-cd ../estimate_xml
-commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-g++ -fopenmp -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ../security_estimation/${commit_id}_estimate_lwe
+$ cd ../estimate_xml
+$ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
+$ g++ -fopenmp -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ../security_estimation/${commit_id}_estimate_lwe
 ```
 
 ## File B: <commit-id>_sorted_attack_cost
@@ -151,8 +151,8 @@ File B contains the attack cost
 ### How to get it?
 * 
 ```sh
-cd ../estimate_xml
-bash sortAttack.sh
+$ cd ../estimate_xml
+$ bash sortAttack.sh
 ```
 
 
@@ -169,7 +169,7 @@ They permit to check if our heuristic is valid when new parameter set are genera
 
 * To see parameter sets for which primal_usvp is not the unique best attack, in terms of estimated bits of security with lwe-estimator tool.
 ```sh
-commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
+$ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
 cat ${commit_id}_sorted_attack_cost | \grep -v ^usvp
 ```
 
