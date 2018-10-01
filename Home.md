@@ -7,7 +7,7 @@ The security level is estimated against LWE attacks using the [lwe-estimator](ht
 
 Additionally, it contains a hardcoded database of parameters for Brakerski/Fan-Vercauteren leveled homomorphic cryptosystem using the last commit of lwe-estimator. 
 
-The lwe-estimator is regularly updated, also we propose a script to automatize update of parameters. 
+The lwe-estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
 # databaseParam
 ## How to read filename?
