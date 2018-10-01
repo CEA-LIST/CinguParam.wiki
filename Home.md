@@ -28,7 +28,7 @@ Filename contain four input parameters.
 * Approximated security level   
 * BKZ reduction model cost 
 * HEAD commit ID 
-* Pathname is in the directory databaseParam/<commit_id>/
+* Pathname is in the directory databaseParam/<commit_id>
 * Filename is <mult_depth>_<bkz_cost_model>_<approx_secu>.xml
 
 ### Example:
