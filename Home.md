@@ -5,6 +5,8 @@ It also propose to estimate the security level of a parameter set.
 
 Parameter sets are stored in xml files.
 
+The security level is estimated using the [lwe-estimator](https://bitbucket.org/malb/lwe-estimator).
+
 
 # databaseParam
 ## How to read filename?
