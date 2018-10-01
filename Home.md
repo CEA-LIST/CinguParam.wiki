@@ -1,7 +1,7 @@
 # CinguParam #
 CinguParam proposes to generate and store parameter sets for homomorphic encryption in a xml file.
 
-It also propose to estimate the security level of a parameter set contained in a xml file.
+It also permits to estimate the security level of a parameter set contained in a xml file.
 
 The security level is estimated against LWE attacks using the [lwe-estimator](https://bitbucket.org/malb/lwe-estimator). 
 
