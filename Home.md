@@ -135,7 +135,7 @@ It is in raw format and we use it to obtain File B.
 ### How to get it?
 * 
 ```sh
-$ cd ../estimate_xml
+$ cd ../estimateParam
 $ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
 $ g++ -fopenmp -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ../security_estimation/${commit_id}_estimate_lwe
 ```
@@ -151,7 +151,7 @@ File B contains the attack cost
 ### How to get it?
 * 
 ```sh
-$ cd ../estimate_xml
+$ cd ../estimateParam
 $ bash sortAttack.sh
 ```
 
