@@ -136,7 +136,7 @@ More precisely, the results concern three attacks :
 It is in raw format and we use it to obtain File B.
 
 ### How to get it?
-* 
+ 
 ```sh
 $ cd ../estimateParam
 $ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
@@ -152,7 +152,7 @@ File B contains the attack cost
 -for each parameter set in the directory xml/<commit-id>.
 
 ### How to get it?
-* 
+
 ```sh
 $ cd ../estimateParam
 $ bash sortAttack.sh
@@ -171,6 +171,7 @@ We added two programs in "../script" directory : checkSecu.cpp and sortAttack.sh
 They permit to check if our heuristic is valid when new parameter set are generated.
 
 * To see parameter sets for which primal_usvp is not the unique best attack, in terms of estimated bits of security with lwe-estimator tool.
+
 ```sh
 $ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
 cat ${commit_id}_sorted_attack_cost | \grep -v ^usvp
