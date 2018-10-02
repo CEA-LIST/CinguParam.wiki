@@ -21,7 +21,7 @@ The repository contains four directories, described below:
 
 * g++ (>=6)
 
-To update gcc and g++ on Ubuntu 16, you can do the following:
+To update gcc and g++ on Ubuntu 16.04, you can do the following:
 
 ```sh
 $ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
