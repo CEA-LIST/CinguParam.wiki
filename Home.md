@@ -19,7 +19,7 @@ The repository contains four directories, described below:
 
 # databaseParam
 
-### Description
+### Short Description
 
 This directory contains parameter sets generated with CinguParam. At top level, the directory contains subdirectories whose name indicate the LWE-Estimator commit ID used to generate them. The file update_history indicate the history of IDs.  
 
@@ -56,7 +56,7 @@ Filename contain four input parameters.
 
 # estimateParam
 
-### Description
+### Short Description
 
 This directory contains program to estimate the security of parameter sets against different LWE attacks and to sort the attacks depending their estimation cost.
 
@@ -96,6 +96,10 @@ $ bash sortAttack.sh
 
 # generateParam
 
+
+### Short Description
+
+This directory contains program to generate a database of parameter sets and to automatically update it if a new commit of the LWE-Estimator is available.
 ## Tools:
 
 * automatizeUpdate
@@ -139,6 +143,11 @@ Note that cron requires that each entry in a crontab end in a newline character.
 ```
 
 # securityEstimation
+
+### Short Description
+
+This directory contains the result of security estimations and the ranking of considered LWE attacks estimation cost on the parameter sets in the database depending on the commit ID of the LWE-Estimator.
+
 
 ## File A:  \<commit-id\>\_estimate\_lwe
 
