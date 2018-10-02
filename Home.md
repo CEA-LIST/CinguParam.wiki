@@ -17,6 +17,20 @@ The repository contains four directories, described below:
 * generateParam
 * securityEstimation
 
+# Requirements
+
+* g++ (>=6)
+
+To update gcc and g++ on Ubuntu 16, you can do the following:
+
+```sh
+$ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+$ sudo apt-get update
+$ sudo apt-get install gcc-6 g++-6
+$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6
+```
+
+
 # databaseParam
 
 ### Short Description
