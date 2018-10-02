@@ -165,7 +165,6 @@ This directory contains the result of security estimations and the ranking of co
 
 ## File A:  \<commit-id\>\_estimate\_lwe
 
-### Description
 File A contains the estimation cost by lwe-estimator (source: https://bitbucket.org/malb/lwe-estimator) for different attacks against each parameter set in the directory xml/\<commit-id\>.
 
 More precisely, the results concern three attacks : 
@@ -184,8 +183,6 @@ $ g++ -fopenmp -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_s
 ```
 
 ## File B: \<commit-id\>\_sorted\_attack\_cost
-
-### Description
 
 File B contains the attack cost
 -sorted by number of bits of security, into ascending order
