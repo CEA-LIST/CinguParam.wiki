@@ -56,6 +56,10 @@ Filename contain four input parameters.
 
 # estimateParam
 
+### Description
+
+This directory contains program to estimate the security of parameter sets against different LWE attacks and to sort the attacks depending their estimation cost.
+
 ## Tools:
 
 * checkSecu
