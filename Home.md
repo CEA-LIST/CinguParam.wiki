@@ -18,6 +18,11 @@ The repository contains four directories, described below:
 * securityEstimation
 
 # databaseParam
+
+### Description
+
+This directory contains parameter sets generated with CinguParam. At top level, the directory contains subdirectories whose name indicate the LWE-Estimator commit ID used to generate them. The file update_history indicate the history of IDs.  
+
 ## How to read filename?
 
 Filename contain four input parameters.
