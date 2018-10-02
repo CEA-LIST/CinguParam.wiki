@@ -168,9 +168,9 @@ This directory contains the result of security estimations and the ranking of co
 File A contains the estimation cost by lwe-estimator (source: https://bitbucket.org/malb/lwe-estimator) for different attacks against each parameter set in the directory xml/\<commit-id\>.
 
 More precisely, the results concern three attacks : 
--primal_usvp
--dual_scale
--primal_decode
+* primal_usvp
+* dual_scale
+* primal_decode
 
 It is in raw format and we use it to obtain File B.
 
