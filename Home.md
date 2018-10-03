@@ -5,7 +5,7 @@ It also permits to estimate the security level of a parameter set described in a
 
 The security level is estimated against LWE attacks using the [LWE-Estimator](https://bitbucket.org/malb/lwe-estimator), a Sage module which provides functions for estimating the concrete security of Learning with Errors instances.
 
-Additionally, CinguParam contains a hardcoded database of parameters for Brakerski/Fan-Vercauteren homomorphic cryptosystem. The parameter sets generated with CinguParam can be used in [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques. 
+Additionally, CinguParam contains a hardcoded database of parameters for Brakerski/Fan-Vercauteren (B/FV) homomorphic cryptosystem. The parameter sets generated with CinguParam can be used in [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques. 
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
