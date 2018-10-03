@@ -21,7 +21,8 @@ Around half of these 320 instances lead to non-practical parameters. This is due
 * Parameter family choice (**compliant with hardness reduction**, error standard deviation is fixed to 2√n. References: [1],[2])
 
 [1] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
-[2] A journey towards practical Fully Homomorphic Encryption, G Bonnoron, Chapter 5, PhD, 2018.
+
+[2] Bonnoron, Guillaume. A journey towards practical Fully Homomorphic Encryption. PhD Thesis, chapter 5, 2018.
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
