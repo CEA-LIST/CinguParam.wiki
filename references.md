@@ -1,7 +1,9 @@
 # Table of References
 
 [1]  Albrecht, Martin R., et al. "Estimate all the {LWE, NTRU} schemes!." (2018).
+
 [2]  Bonnoron, Guillaume. A journey towards practical Fully Homomorphic Encryption. PhD Thesis, chapter 5, algorithm 5.9, p.76, 2018.
+
 [3] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
 
 
