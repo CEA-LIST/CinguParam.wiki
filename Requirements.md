@@ -1,5 +1,3 @@
-# Requirements
-
 * g++ (>=6)
 
 To update gcc and g++ on Ubuntu 16.04, you can do the following:
