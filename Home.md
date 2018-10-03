@@ -8,7 +8,7 @@ The security level is estimated against known LWE attacks using the [LWE-Estimat
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
  
-Keep aware, every update does not necessarily impacts attack cost estimation. Also, CinguParam contains a hardcoded database of parameters for Brakerski/Fan-Vercauteren (B/FV) homomorphic cryptosystem. The parameter sets generated with CinguParam can be used in [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques.
+Keep aware, every update does not necessarily impacts best known attack cost estimation. Also, CinguParam contains a hardcoded database of parameters for Brakerski/Fan-Vercauteren (B/FV) homomorphic cryptosystem. The parameter sets generated with CinguParam can be used in [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques.
 
 
 
