@@ -38,8 +38,8 @@ Goal: It serves to check estimated security level of parameters contained in xml
 Usage:
 
 ```sh
-$ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-$ g++ -fopenmp  -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ${commit_id}_estimate_lwe
+commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
+g++ -fopenmp  -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ${commit_id}_estimate_lwe
 ```
 
 ## File A:  \<commit-id\>\_estimate\_lwe
@@ -63,7 +63,7 @@ Usage:
 
 
 ```sh
-$ bash sortAttack.sh
+bash sortAttack.sh
 ```
 
 ## File B: \<commit-id\>\_sorted\_attack\_cost
@@ -88,7 +88,7 @@ They permit to check if our heuristic is valid when new parameter set are genera
 * To see parameter sets for which primal_usvp is not the unique best attack, in terms of estimated bits of security with lwe-estimator tool.
 
 ```sh
-$ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
+commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
 cat ${commit_id}_sorted_attack_cost | \grep -v ^usvp
 ```
 
@@ -119,7 +119,7 @@ Output directory: storeParam
 Usage:
 
 ```sh
-$ g++ -fopenmp -o updateParam updateParam.cpp -lboost_system -lboost_filesystem && ./updateParam 
+g++ -fopenmp -o updateParam updateParam.cpp -lboost_system -lboost_filesystem && ./updateParam 
 ```
 
 
@@ -132,9 +132,9 @@ Requirement : activate and enable cron service, edit crontab
 Usage:
 
 ```sh
-$ sudo systemctl enable --now cronie # (on ArchLinux)
-$ sudo systemctl enable --now cron # (on Debian, Ubuntu)
-$ crontab -e # This command permits to edit crontab. An example is given below.
+sudo systemctl enable --now cronie # (on ArchLinux)
+sudo systemctl enable --now cron # (on Debian, Ubuntu)
+crontab -e # This command permits to edit crontab. An example is given below.
 ```
 
 Example:
