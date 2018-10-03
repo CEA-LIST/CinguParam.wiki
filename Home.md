@@ -18,7 +18,7 @@ It consists of an  **incomplete** database of parameter sets for:
 
 Around half of these 320 instances lead to non-practical parameters. This is due to:
 * Implementation choice (Cingulata one)
-* Algorithm choice (compliant with hardness reduction, error standard deviation is fixed to 2√n)
+* Algorithm choice (**compliant with hardness reduction**, error standard deviation is fixed to 2√n)
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
