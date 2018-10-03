@@ -26,6 +26,8 @@ Around half of these 320 instances lead to non-practical parameters. This is due
 
 [2] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
 
+There is a **gap**. That is, estimated security is much bigger (more than
+64 bits) than desired security.
 
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
