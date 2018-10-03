@@ -1,4 +1,4 @@
-# Table of Wiki References
+# Wiki References
 
 [1]  Albrecht, Martin R., et al. "Estimate all the {LWE, NTRU} schemes!." (2018).
 
