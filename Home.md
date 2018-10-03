@@ -7,7 +7,7 @@ The security level is estimated against known LWE attacks using the [LWE-Estimat
 
 Additionally, CinguParam contains a hardcoded database of parameters for Brakerski/Fan-Vercauteren (B/FV) homomorphic cryptosystem. The parameter sets generated with CinguParam can be used in [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques.
 
-It consists of an  **incomplete** database of parameter sets for:
+It consists of an  incomplete database of parameter sets for:
 * 1≤L≤20 (L refers to the multiplicative depth)
 * Desired security levels: 80 , 128, 192, 256. For ANSSI, security must be at least 100.
 * Four BKZ reduction cost models, from the more optimistic to the more pessimistic:
@@ -20,14 +20,9 @@ Around half of these 320 instances lead to non-practical parameters. This is due
 * Implementation choice: B/FV in Cingulata where parameters n and q are powers of 2
 * Algorithm choice: \[1] which is **compliant with hardness reduction** (see [2]), and for which, error standard deviation is fixed to 2√n) 
 
-
-
 [1] Bonnoron, Guillaume. A journey towards practical Fully Homomorphic Encryption. PhD Thesis, chapter 5, algorithm 5.9, p.76, 2018.
 
 [2] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
-
-There is a **gap**. That is, estimated security is much bigger (more than
-64 bits) than desired security.
 
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
