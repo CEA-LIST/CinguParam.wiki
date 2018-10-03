@@ -7,21 +7,6 @@ The security level is estimated against known LWE attacks using the [LWE-Estimat
 
 Additionally, CinguParam contains a hardcoded database of parameters for Brakerski/Fan-Vercauteren (B/FV) homomorphic cryptosystem. The parameter sets generated with CinguParam can be used in [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques.
 
-It consists of an  incomplete database of parameter sets for:
-* 1≤L≤20 (L refers to the multiplicative depth)
-* Desired security levels: 80 , 128, 192, 256. For ANSSI, security must be at least 100.
-* Four BKZ reduction cost models (see \[1] on References Page), from the more optimistic to the more pessimistic:
-     * BKZ Enum
-     * BKZ Sieve
-     * Core Sieve
-     * Q-Core Sieve
-
-Around half of these 320 instances lead to non-practical parameters. There is a gap. That is, estimated security is much bigger (more than
-64 bits) than desired security. This is due to:
-* Algorithm choice: inspired from algorithm \[2] which is **compliant with hardness reduction** (see [3]), and for which, error standard deviation is fixed to 2√n 
-* Implementation choice: parameters compliant with B/FV in Cingulata, that is, the dimension n and the modulus q are powers of 2.
-
-
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
@@ -197,7 +182,21 @@ Filename contain three input parameters.
 * Estimated security level against primal uSVP attack is indicated in the xml file. 
 * Other input parameters have default value given in the script genParam.sage. 
 
+## Hardcoded Database
 
+The tool proposes an  incomplete database of parameter sets for:
+* 1≤L≤20 (L refers to the multiplicative depth)
+* Desired security levels: 80, 128, 192, 256. For ANSSI, security must be at least 100.
+* Four BKZ reduction cost models (see \[1] on References Page), from the more optimistic to the more pessimistic:
+     * BKZ Enum
+     * BKZ Sieve
+     * Core Sieve
+     * Q-Core Sieve
+
+Around half of these 320 instances lead to non-practical parameters. There is a gap. That is, estimated security is much bigger (more than
+64 bits) than desired security. This is due to:
+* Algorithm choice: inspired from algorithm \[2] which is **compliant with hardness reduction** (see [3]), and for which, error standard deviation is fixed to 2√n 
+* Implementation choice: parameters compliant with B/FV in Cingulata, that is, the dimension n and the modulus q are powers of 2.
 
 
 ## License ##
