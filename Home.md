@@ -40,18 +40,16 @@ The repository contains four directories, described below:
 
 This directory contains parameter sets generated with CinguParam. At top level, the directory contains subdirectories whose name indicate the LWE-Estimator commit ID used to generate them. The file update_history indicate the history of IDs.  
 
-![incomplete_db](/uploads/9aa8f661710be3eceff61ca10fa014bf/incomplete_db.png)
 
 ## How to read filename?
 
-Filename contain four input parameters.
+Filename contain three input parameters.
 
 ### Generic:
 
 * Multiplicative depth 
 * Approximated security level   
 * BKZ reduction model cost 
-* HEAD commit ID 
 * Pathname is in the directory databaseParam/\<commit_id\>
 * Filename is \<mult\_depth\>\_\<bkz\_cost\_model\>\_\<approx\_secu\>.xml
 
