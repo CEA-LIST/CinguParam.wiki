@@ -95,7 +95,7 @@ Usage:
 
 ```sh
 $ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-$ g++ -fopenmp  -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ../databaseParam/check/${commit_id}_estimate_lwe
+$ g++ -fopenmp  -lpugixml -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system && ./checkSecu 2>&1 | tee -a ../securityEstimation/check/${commit_id}_estimate_lwe
 ```
 
 ### sortAttack
