@@ -25,7 +25,7 @@ Around half of these 320 instances lead to non-practical parameters. There is a 
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
-The repository contains four directories, described below:
+The repository contains three directories, described below:
 * databaseParam
 * estimateParam
 * generateParam
