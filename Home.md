@@ -86,7 +86,7 @@ These tools makes use of the xml database contained in the directory databasePar
 
 ### checkSecu
 
-Goal: It serves to check estimated security level of parameters contained in xml files. Security is estimated against primal_uSVP, dual_scale, primal_decode attacks. It is used to check generated parameters are still secure.
+Goal: It serves to check estimated security level of parameters contained in xml files. Security is estimated against primal_uSVP, dual_scale, primal_decode attacks. It is used to check generated parameters are still secure. The result is stored in File A.
 
 
 Usage:
@@ -110,7 +110,7 @@ It is in raw format and we use it to obtain File B.
 
 ### sortAttack
 
-Goal: It permits to determine the best estimated attack against a parameter set according lwe-estimator (HEAD commit). It is used to check primal_uSVP is the best attack against generated parameter by our algorithm  as we notice experimentally.
+Goal: It permits to determine the best estimated attack against a parameter set according lwe-estimator (HEAD commit). It is used to check primal_uSVP is the best attack against generated parameter by our algorithm  as we notice experimentally. The result is stored in File B
 
 
 Usage:
