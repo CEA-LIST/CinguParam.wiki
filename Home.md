@@ -10,7 +10,7 @@ Additionally, CinguParam contains a hardcoded database of parameters for Brakers
 It consists of an  incomplete database of parameter sets for:
 * 1≤L≤20 (L refers to the multiplicative depth)
 * Desired security levels: 80 , 128, 192, 256. For ANSSI, security must be at least 100.
-* Four BKZ reduction cost models, from the more optimistic to the more pessimistic:
+* Four BKZ reduction cost models \[1], from the more optimistic to the more pessimistic:
      * BKZ Enum
      * BKZ Sieve
      * Core Sieve
@@ -18,11 +18,7 @@ It consists of an  incomplete database of parameter sets for:
 
 Around half of these 320 instances lead to non-practical parameters. This is due to:
 * Implementation choice: B/FV in Cingulata where parameters n and q are powers of 2
-* Algorithm choice: \[1] which is **compliant with hardness reduction** (see [2]), and for which, error standard deviation is fixed to 2√n) 
-
-[1] Bonnoron, Guillaume. A journey towards practical Fully Homomorphic Encryption. PhD Thesis, chapter 5, algorithm 5.9, p.76, 2018.
-
-[2] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
+* Algorithm choice: \[2] which is **compliant with hardness reduction** (see [3]), and for which, error standard deviation is fixed to 2√n) 
 
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
