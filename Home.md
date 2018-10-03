@@ -20,7 +20,7 @@ Around half of these 320 instances lead to non-practical parameters. This is due
 * Implementation choice (with B/FV in Cingulata, n and q are powers of 2)
 * Parameter family choice (**compliant with hardness reduction**, error standard deviation is fixed to 2√n)
 
-About hardness reduction, see Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
+See Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
