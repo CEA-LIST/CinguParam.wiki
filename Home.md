@@ -10,7 +10,7 @@ Additionally, CinguParam contains a hardcoded database of parameters for Brakers
 It consists of an  incomplete database of parameter sets for:
 * 1≤L≤20 (L refers to the multiplicative depth)
 * Desired security levels: 80 , 128, 192, 256. For ANSSI, security must be at least 100.
-* Four BKZ reduction cost models (see \[1]), from the more optimistic to the more pessimistic:
+* Four BKZ reduction cost models (see \[1] on References Page), from the more optimistic to the more pessimistic:
      * BKZ Enum
      * BKZ Sieve
      * Core Sieve
