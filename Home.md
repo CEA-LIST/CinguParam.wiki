@@ -110,7 +110,7 @@ It is in raw format and we use it to obtain File B.
 
 ### sortAttack
 
-Goal: It permits to determine the best estimated attack against a parameter set according lwe-estimator (HEAD commit). It is used to check primal_uSVP is the best attack against generated parameter by our algorithm  as we notice experimentally. The result is stored in File B
+Goal: It permits to determine the best estimated attack against a parameter set according lwe-estimator (HEAD commit). It is used to check primal_uSVP is the best attack against generated parameter by our algorithm  as we notice experimentally. The result is stored in File B.
 
 
 Usage:
