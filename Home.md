@@ -18,7 +18,7 @@ It consists of an  **incomplete** database of parameter sets for:
 
 Around half of these 320 instances lead to non-practical parameters. This is due to:
 * Implementation choice: B/FV in Cingulata where parameters n and q are powers of 2
-* Algorithm choice: \[1] which is **compliant with hardness reduction [2]**, and for which, error standard deviation is fixed to 2√n) 
+* Algorithm choice: \[1] which is **compliant with hardness reduction** (see [2] for info), and for which, error standard deviation is fixed to 2√n) 
 
 
 
