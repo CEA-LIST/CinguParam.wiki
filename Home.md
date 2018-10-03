@@ -18,9 +18,10 @@ It consists of an  **incomplete** database of parameter sets for:
 
 Around half of these 320 instances lead to non-practical parameters. This is due to:
 * Implementation choice (with B/FV in Cingulata, n and q are powers of 2)
-* Parameter family choice (**compliant with hardness reduction** (see [1]), error standard deviation is fixed to 2√n)
+* Parameter family choice (**compliant with hardness reduction**, error standard deviation is fixed to 2√n. References: [1],[2])
 
 [1] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
+[2] A journey towards practical Fully Homomorphic Encryption, G Bonnoron, Chapter 5, PhD, 2018.
 
 The LWE-Estimator is regularly updated. In return, CinguParam proposes a script to automatize update of parameters. 
 
