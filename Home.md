@@ -181,11 +181,12 @@ Filename contain three input parameters.
 
 * Approximated security level is the highest value among 80 and multiples of 64 (128, 192, 256...) which is lower than estimated security level. 
 * Estimated security level against primal uSVP attack is indicated in the xml file. 
-* Other input parameters have default value given in the script genParam.sage. 
+* Other input parameters have default value given in the script genParam.sage.
+* genParamObsolete.py is the Python script used in the first version of Cingulata.  
 
 ## Hardcoded Database
 
-The tool proposes an  incomplete database of parameter sets for:
+The tool proposes an  incomplete database of parameter sets for B/FV cryptosystem with:
 * 1≤L≤20 (L refers to the multiplicative depth)
 * Desired security levels: 80, 128, 192, 256. For ANSSI, security must be at least 100.
 * Four BKZ reduction cost models (see \[1] on References Page), from the more optimistic to the more pessimistic:
