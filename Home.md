@@ -77,7 +77,7 @@ File B contains the attack cost
 
 
 
-## Comment [june 2018]
+## Comment [june 2018 - october 2018]
 
 Current results indicate primal_usvp is the best attack against all parameter set obtained by our script genParams.sage, according to the LWE-Estimator tool. 
 In the generation script, we only consider primal_usvp attack to estimate security.
