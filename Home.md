@@ -90,7 +90,7 @@ They permit to check if our heuristic is valid when new parameter set are genera
 
 ```sh
 commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-cat ${commit_id}_sorted_attack_cost | \grep -v ^usvp
+cat ${commit_id}_sorted_attack_cost | grep -v ^usvp
 ```
 
 Other approaches can be adopted to generate secure paramters and there is no argument to consider only primal_usvp attack, in the general case.
