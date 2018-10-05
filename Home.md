@@ -204,8 +204,6 @@ Around half of these 320 instances lead to non-practical parameters. There is a 
 ## License ##
 CinguParam is released under the [CeCILL-C](licenseContent) license, a free software license adapted to both international and French legal matters that is fully compatible with the FSF's GNU/LGPL license.
 
-## Acknowledgments ##
-This open-source project is the result of the work done by the CEA-LIST crypto team but wouldn't have been possible without some great external collaborations. Check [here](acknowledgments) the list of people (and supporting research projects) which have contributed to one extent or another to Cingulata current version. 
 
 ## Contributing ##
 If you would also like to contribute to CinguParam, we welcome any new initiative. So please feel free to make a pull-request and the changes will be merged into the upstream branch, after review, by the awesome admnistrators of the git-hub repository (aka Renaud and Sergiu). As a bare minimum, no update should break any of the existing compiler tests.  Of course, we'll be more than happy to have preliminary discussions on any new contributions.
