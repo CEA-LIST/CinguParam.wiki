@@ -1,5 +1,5 @@
 # CinguParam #
-CinguParam proposes to generate and store parameter sets for homomorphic encryption in a xml file with OpenMP.
+CinguParam proposes to generate and store parameter sets for homomorphic encryption in xml files, with OpenMP.
 
 It also permits to estimate the security level of a parameter set described in a xml file.
 
