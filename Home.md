@@ -139,7 +139,7 @@ crontab -e # This command permits to edit crontab. An example is given below.
 ```
 
 Example:
-To execute automatizeUpdate each Saturday at 6am, add this line.
+To execute automatizeUpdate each Saturday at 10am, add this line.
 Note that cron requires that each entry in a crontab end in a newline character.
 ```cron
 0 10 * * 6 bash [REPOSITORY DIRECTORY]/generateParam/automatizeUpdate.sh
