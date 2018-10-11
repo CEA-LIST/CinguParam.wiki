@@ -1,6 +1,6 @@
-## ArchLinux, Debian 9.2, Ubuntu 16.04
+# ArchLinux, Debian 9.2, Ubuntu 16.04
 
-# Debian 9.2, Ubuntu 16.04 :
+## Debian 9.2, Ubuntu 16.04 :
 
 To build and install CinguParam, you will need to have installed the following packages or tools
 
@@ -33,7 +33,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 ```
 
 
-#Archlinux
+## Archlinux
 
 To build and install CinguParam, you will need to have installed the following packages:
 
