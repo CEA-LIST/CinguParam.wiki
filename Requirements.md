@@ -12,12 +12,14 @@ libpugixml-dev
 
 To install the above common packages and tools, run on the command line:
 
+```sh
 #!shell
 sudo apt-get install  git
 sudo apt-get install libxml2-utils
 sudo apt-get install mmv 
 sudo apt-get install sagemath
 sudo apt-get install libboost-all-dev libpugixml-dev
+```
 
 g++ (>=6)
 
