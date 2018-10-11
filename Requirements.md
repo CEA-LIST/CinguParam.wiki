@@ -7,10 +7,11 @@ To build and install CinguParam, you will need to have installed the following p
 * g++ (>=6) 
 * git
 * libxml2-utils
-* mmv 
-* sagemath
 * libboost-all-dev
 * libpugixml-dev
+* sagemath
+* mmv 
+* dialog
 
 To install the above common packages and tools, run on the command line:
 
@@ -19,6 +20,7 @@ sudo apt-get install  git
 sudo apt-get install libxml2-utils
 sudo apt-get install mmv 
 sudo apt-get install sagemath
+sudo apt-get install dialog
 sudo apt-get install libboost-all-dev libpugixml-dev
 ```
 
@@ -39,13 +41,13 @@ To build and install CinguParam, you will need to have installed the following p
 
 * g++
 * git
-* mmv 
-* sagemath
 * boost-libs
 * boost
 * pugixml
 * libxml2
-
+* sagemath
+* mmv 
+* dialog
 
 You can run the following commands:
 
@@ -58,6 +60,7 @@ sudo pacman -S boost-libs
 sudo pacman -S boost
 sudo pacman -S pugixml
 sudo pacman -S libxml2
+sudo pacman -S dialog
 ```
 
 For mmv, clone the [AUR repository](https://aur.archlinux.org/packages/mmv/):
