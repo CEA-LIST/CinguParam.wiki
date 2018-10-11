@@ -60,7 +60,15 @@ sudo pacman -S pugixml
 sudo pacman -S libxml2
 ```
 
-For mmv, clone the [git repository](https://aur.archlinux.org/mmv.git), go into the directory containing PKGBUILD, then execute:
+For mmv, clone the [git repository](https://aur.archlinux.org/mmv.git).
+
 ```sh
+git clone https://aur.archlinux.org/mmv.git
+```
+
+Go into the directory containing PKGBUILD, then execute:
+
+```sh
+git clone https://aur.archlinux.org/mmv.git
 	makepkg -si
 ```
