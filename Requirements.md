@@ -1,6 +1,8 @@
-ArchLinux, Debian 9.2, Ubuntu 16.04
+## ArchLinux, Debian 9.2, Ubuntu 16.04
 
-Debian 9.2, Ubuntu 16.04 :to build and install CinguParam, you will need to have installed the following packages or tools
+# Debian 9.2, Ubuntu 16.04 :
+
+To build and install CinguParam, you will need to have installed the following packages or tools
 
 * g++ (>=6) 
 * git
@@ -31,8 +33,11 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 ```
 
 
-Regarding Archlinux to build and install CinguParam, you will need to have installed the following packages:
+#Archlinux
 
+To build and install CinguParam, you will need to have installed the following packages:
+
+* g++
 * git
 * mmv 
 * sagemath
@@ -46,6 +51,7 @@ You can run the following commands:
 
 
 ```sh
+sudo pacman -S gcc
 sudo pacman -S git
 sudo pacman -S sagemath
 sudo pacman -S boost-libs
