@@ -60,7 +60,7 @@ sudo pacman -S pugixml
 sudo pacman -S libxml2
 ```
 
-For mmv, clone the [git repository](https://aur.archlinux.org/mmv.git).
+For mmv, clone the [AUR repository](https://aur.archlinux.org/packages/mmv/).
 
 ```sh
 git clone https://aur.archlinux.org/mmv.git
