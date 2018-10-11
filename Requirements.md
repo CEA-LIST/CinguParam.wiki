@@ -22,7 +22,7 @@ sudo apt-get install libboost-all-dev libpugixml-dev
 
 * g++ (>=6) 
 
-If needed ( dire pourquoi ) , to update gcc and g++ on Ubuntu 16.04, you can do the following:
+To update gcc and g++ on Ubuntu 16.04, you can do the following:
 ```sh
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
