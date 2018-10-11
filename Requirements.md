@@ -34,8 +34,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 Regarding Archlinux to build and install CinguParam, you will need to have installed the following packages:
 
 * git
-* mmv aur+
-* clone  AUR repository  i.e mmv (url found in  web)
+* mmv 
 * sagemath
 * boost-libs
 * boost
