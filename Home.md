@@ -151,7 +151,7 @@ Note that cron requires that each entry in a crontab end in a newline character.
 
 ### Short Description
 
-This directory contains parameter sets generated with CinguParam. At top level, the directory contains subdirectories whose name indicate the LWE-Estimator commit ID used to generate them. The file update_history indicate the history of IDs.  
+This directory contains parameter sets generated with CinguParam. At top level, the directory contains subdirectories whose name indicate the LWE-Estimator commit ID used to generate them. 
 
 
 ## How to read filename?
