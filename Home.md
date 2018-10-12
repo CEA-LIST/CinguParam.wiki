@@ -45,7 +45,7 @@ g++  -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system -lpugixml && .
 
 ## File A:  \<commit-id\>\_estimate\_lwe
 
-File A contains the estimation cost by the LWE-Estimator for different attacks against each parameter set in the directory xml/\<commit-id\>.
+File A contains the estimation cost by the LWE-Estimator for different attacks against each parameter set in the directory estimateParam/\<commit-id\>.
 
 More precisely, the results concern three attacks : 
 * primal_usvp
@@ -71,7 +71,7 @@ bash sortAttack.sh
 
 File B contains the attack cost
 -sorted by number of bits of security, into ascending order
--for each parameter set in the directory xml/\<commit-id\>.
+-for each parameter set in the directory estimateParam/\<commit-id\>.
 
 
 
