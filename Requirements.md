@@ -20,7 +20,6 @@ sudo apt-get install git
 sudo apt-get install libxml2-utils
 sudo apt-get install mmv 
 sudo apt-get install sagemath
-sudo apt-get install dialog
 sudo apt-get install libboost-all-dev libpugixml-dev
 ```
 
