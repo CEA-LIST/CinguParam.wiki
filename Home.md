@@ -1,5 +1,6 @@
 # CinguParam #
-CinguParam proposes to generate and store parameter sets for homomorphic encryption in xml files, with [OpenMP](https://www.openmp.org/).
+
+CinguParam proposes to generate and store parameter sets for homomorphic encryption in xml files, with [OpenMP](https://www.openmp.org/). 
 
 It also permits to estimate the security level of a parameter set described in a xml file.
 
@@ -7,7 +8,7 @@ The security level is estimated against known LWE attacks using the [LWE-Estimat
 
 The LWE-Estimator is updated. In return, CinguParam proposes a script to automatize update of parameters. 
  
-Keep aware, every update does not necessarily impacts best known attack cost estimation. Also, CinguParam contains a hardcoded database of parameters for [Brakerski/Fan-Vercauteren](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.400.6346&rep=rep1&type=pdf) (B/FV) homomorphic cryptosystem. The parameter sets generated with CinguParam can be used in [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques.
+Keep aware, every update does not necessarily impacts best known attack cost estimation. Also, CinguParam contains a hardcoded database of parameters for [Brakerski/Fan-Vercauteren](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.400.6346&rep=rep1&type=pdf) (B/FV) homomorphic cryptosystem. The parameter sets generated and stored by CinguParam are used by [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques. 
 
 
 
@@ -93,7 +94,7 @@ commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | aw
 cat ${commit_id}_sorted_attack_cost | grep -v ^usvp
 ```
 
-Other approaches can be adopted to generate secure paramters and there is no argument to consider only primal_usvp attack, in the general case.
+Other approaches can be adopted to generate secure parameters and there is no argument to consider only primal_usvp attack, in the general case.
 
 
 
