@@ -11,7 +11,7 @@ To build and install CinguParam, you will need to have installed the following p
 * libpugixml-dev
 * mmv 
 * parallel
-* sagemath (optionnal, needed for database update)
+* sagemath (optional, needed for database update)
 
 To install the above common packages and tools, run on the command line:
 
@@ -47,7 +47,7 @@ To build and install CinguParam, you will need to have installed the following p
 * libxml2
 * mmv 
 * parallel
-* sagemath (optionnal, needed for database update)
+* sagemath (optional, needed for database update)
 
 You can run the following commands:
 
