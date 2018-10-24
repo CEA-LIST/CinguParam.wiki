@@ -4,7 +4,7 @@ CinguParam proposes to generate and store parameter sets for homomorphic encrypt
 
 It also permits to estimate the security level of a parameter set described in a xml file.
 
-The security level is estimated against known LWE attacks using the [LWE-Estimator](https://bitbucket.org/malb/lwe-estimator), a Sage module which provides functions for estimating the concrete security of Learning with Errors instances.
+The security level is estimated against known [LWE](https://cims.nyu.edu/~regev/papers/lwesurvey.pdf) attacks using the [LWE-Estimator](https://bitbucket.org/malb/lwe-estimator), a Sage module which provides functions for estimating the concrete security of Learning with Errors instances.
 
 The LWE-Estimator is updated. In return, CinguParam proposes a script to automatize update of parameters. 
  
