@@ -21,9 +21,9 @@ sudo apt-get install libxml2-utils
 sudo apt-get install mmv 
 sudo apt-get install libboost-all-dev libpugixml-dev
 sudo apt-get install parallel
-: Debian Only
+: Debian only
 sudo apt-get install sagemath g++
-: Ubuntu 16.04
+: Ubuntu 16.04 only
 sudo apt-add-repository -y ppa:aims/sagemath
 sudo apt-get update
 sudo apt-get install sagemath-upstream-binary
