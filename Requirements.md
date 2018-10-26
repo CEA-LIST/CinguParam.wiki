@@ -27,21 +27,17 @@ sudo apt-get install parallel
 sudo apt-get install sagemath g++
 ```
 
-* sage (Ubuntu 16.04)
+* sage et g++ (Ubuntu 16.04)
 ```sh
 sudo apt-add-repository -y ppa:aims/sagemath
 sudo apt-get update
 sudo apt-get install sagemath-upstream-binary
-```
 
-* g++ (>=6) (Ubuntu 16.04)
-```sh
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
 sudo apt-get install gcc-6 g++-6
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/
 ```
-
 
 
 ## Archlinux
