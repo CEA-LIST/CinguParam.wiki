@@ -21,14 +21,9 @@ sudo apt-get install libxml2-utils
 sudo apt-get install mmv 
 sudo apt-get install libboost-all-dev libpugixml-dev
 sudo apt-get install parallel
-```
-* sage et g++ (Debian 9.2)
-```sh
+: Debian Only
 sudo apt-get install sagemath g++
-```
-
-* sage et g++ (Ubuntu 16.04)
-```sh
+: Ubuntu 16.04
 sudo apt-add-repository -y ppa:aims/sagemath
 sudo apt-get update
 sudo apt-get install sagemath-upstream-binary
@@ -36,8 +31,6 @@ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
 sudo apt-get install gcc-6 g++-6
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/
-```
-
 
 ## Archlinux
 
