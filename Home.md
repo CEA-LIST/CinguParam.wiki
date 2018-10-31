@@ -84,7 +84,7 @@ Current results indicate primal_usvp is the best attack against all parameter se
 In the generation script, we only consider primal_usvp attack to estimate security.
 This is only heuristic .
  
-We added two programs in "../script" directory : checkSecu.cpp and sortAttack.sh.
+We added two programs in "../estimateParam" directory : checkSecu.cpp and sortAttack.sh.
 They permit to check if our heuristic is valid when new parameter set are generated.
 
 * To see parameter sets for which primal_usvp is not the unique best attack, in terms of estimated bits of security with the LWE-Estimator tool.
