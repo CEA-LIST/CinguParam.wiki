@@ -40,8 +40,8 @@ Goal: It serves to check estimated security level of parameters contained in xml
 Usage:
 
 ```sh
-commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-g++  -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system -lpugixml && ./checkSecu 2>&1 | tee -a ${commit_id}_estimate_lwe
+HEAD_ID=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
+g++  -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system -lpugixml && ./checkSecu 2>&1 | tee -a ${HEAD_ID}_estimate_lwe
 ```
 
 ## File A:  \<commit-id\>\_estimate\_lwe
@@ -90,8 +90,8 @@ They permit to check if our heuristic is valid when new parameter set are genera
 * To see parameter sets for which primal_usvp is not the unique best attack, in terms of estimated bits of security with the LWE-Estimator tool.
 
 ```sh
-commit_id=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-cat ${commit_id}_sorted_attack_cost | grep -v ^usvp
+HEAD_ID=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
+cat ${HEAD_ID}_sorted_attack_cost | grep -v ^usvp
 ```
 
 Other approaches can be adopted to generate secure parameters and there is no argument to consider only primal_usvp attack, in the general case.
