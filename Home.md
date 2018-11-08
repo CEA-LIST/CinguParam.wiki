@@ -44,7 +44,7 @@ COMMIT_ID=$(awk '{w=$1} END{print w}' ../storeParam/commit.log )
 g++  -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system -lpugixml && ./checkSecu 2>&1 | tee -a ${COMMIT_ID}_estimate_lwe
 ```
 
-## File A:  \<COMMIT_ID\>\_estimate\_lwe
+## File A: `${COMMIT_ID}_estimate_lwe`
 
 File A contains the estimation cost by the LWE-Estimator for different attacks against each parameter set in the directory estimateParam/\<commit-id\>.
 
