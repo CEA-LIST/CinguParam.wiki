@@ -22,7 +22,7 @@ The repository contains three directories, described below:
 
 ### Short Description
 
-This directory contains program to estimate the security of parameter sets against different LWE attacks and to sort the attacks depending their estimation cost. The result of security estimations and the ranking of considered LWE attacks estimation cost on the parameter sets in the database depending on the commit ID of the LWE-Estimator.
+This directory contains program to estimate the security of parameter sets against different LWE attacks and to sort the attacks depending their estimation cost.
 
 ## Tools:
 
