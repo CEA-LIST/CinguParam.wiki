@@ -34,7 +34,7 @@ These tools makes use of the xml database contained in the directory storeParam.
 
 ### checkSecu
 
-Goal: It serves to check estimated security level of parameters contained in xml files. Security is estimated against primal_uSVP, dual_scale, primal_decode attacks. It is used to check generated parameters are still secure. The result is stored in `${COMMIT_ID}_estimate_lwe`.
+Goal: It serves to check estimated security level of parameters contained in xml files. Security is estimated against primal_uSVP, dual_scale, primal_decode attacks. It is used to check generated parameters are still secure. The result is stored in the file `${COMMIT_ID}_estimate_lwe`.
 
 
 Usage:
