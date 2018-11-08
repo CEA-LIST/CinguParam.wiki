@@ -40,8 +40,8 @@ Goal: It serves to check estimated security level of parameters contained in xml
 Usage:
 
 ```sh
-HEAD_ID=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-g++  -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system -lpugixml && ./checkSecu 2>&1 | tee -a ${HEAD_ID}_estimate_lwe
+COMMIT_ID=$(awk '{w=$1} END{print w}' ../storeParam/commit.log )
+g++  -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system -lpugixml && ./checkSecu 2>&1 | tee -a ${COMMIT_ID}_estimate_lwe
 ```
 
 ## File A:  \<commit-id\>\_estimate\_lwe
@@ -58,7 +58,7 @@ It is in raw format and we use it to obtain File B.
 
 ### sortAttack
 
-Goal: It permits to determine the best estimated attack against a parameter set according the LWE-Estimator (HEAD commit). It is used to check primal_uSVP is the best attack against generated parameter by our algorithm  as we notice experimentally. The result is stored in File B.
+Goal: It permits to determine the best estimated attack against a parameter set according the LWE-Estimator. It is used to check primal_uSVP is the best attack against generated parameter by our algorithm  as we notice experimentally. The result is stored in File B.
 
 
 Usage:
@@ -90,8 +90,8 @@ They permit to check if our heuristic is valid when new parameter set are genera
 * To see parameter sets for which primal_usvp is not the unique best attack, in terms of estimated bits of security with the LWE-Estimator tool.
 
 ```sh
-HEAD_ID=$(git ls-remote https://bitbucket.org/malb/lwe-estimator.git HEAD | awk '{print $1}'  | cut -c-7 )
-cat ${HEAD_ID}_sorted_attack_cost | grep -v ^usvp
+COMMIT_ID=$(awk '{w=$1} END{print w}' ../storeParam/commit.log )
+cat ${COMMIT_ID}_sorted_attack_cost | grep -v ^usvp
 ```
 
 Other approaches can be adopted to generate secure parameters and there is no argument to consider only primal_usvp attack, in the general case.
@@ -175,7 +175,7 @@ Filename contain three input parameters.
 * Multiplicative depth = 7
 * Approximated security level = 128 
 * BKZ reduction model cost = bkz_enum
-* HEAD commit ID = 0b16750 
+* Commit ID = 0b16750 
 * Generation method = bitsizeinc
 * Pathname is in the directory storeParam/0b16750/
 * Filename is 7_bkz_enum_128.xml
