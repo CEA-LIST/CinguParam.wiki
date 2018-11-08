@@ -34,7 +34,7 @@ These tools makes use of the xml database contained in the directory storeParam.
 
 ### checkSecu
 
-Goal: It serves to check estimated security level of parameters contained in xml files. Security is estimated against primal_uSVP, dual_scale, primal_decode attacks. It is used to check generated parameters are still secure. The result is stored in File A.
+Goal: It serves to check estimated security level of parameters contained in xml files. Security is estimated against primal_uSVP, dual_scale, primal_decode attacks. It is used to check generated parameters are still secure. The result is stored in ${COMMIT_ID}_estimate_lwe.
 
 
 Usage:
@@ -44,7 +44,7 @@ COMMIT_ID=$(awk '{w=$1} END{print w}' ../storeParam/commit.log )
 g++  -o checkSecu checkSecu.cpp -lboost_filesystem -lboost_system -lpugixml && ./checkSecu 2>&1 | tee -a ${COMMIT_ID}_estimate_lwe
 ```
 
-## File A:  \<commit-id\>\_estimate\_lwe
+## File A:  \<COMMIT_ID\>\_estimate\_lwe
 
 File A contains the estimation cost by the LWE-Estimator for different attacks against each parameter set in the directory estimateParam/\<commit-id\>.
 
@@ -68,7 +68,7 @@ Usage:
 bash sortAttack.sh
 ```
 
-## File B: \<commit-id\>\_sorted\_attack\_cost
+## File B: \<COMMIT_ID\>\_sorted\_attack\_cost
 
 File B contains the attack cost
 -sorted by number of bits of security, into ascending order
