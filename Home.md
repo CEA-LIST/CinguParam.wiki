@@ -206,7 +206,7 @@ Around half of these 320 instances lead to non-practical parameters. There is a 
 ## License ##
 CinguParam is released under the [CeCILL-C](licenseContent) license, a free software license adapted to both international and French legal matters that is fully compatible with the FSF's GNU/LGPL license.
 
-CEA only integrates the LWE-estimator ([commit a2296b8](https://bitbucket.org/malb/lwe-estimator/commits/a2296b8b42a1cbbdc75ac7866f0ed3933972bdff)). It is used AS IS.
+The LWE-estimator ([commit HEAD](https://bitbucket.org/malb/lwe-estimator/commits/HEAD)) is used AS IS by CEA. 
 
 CinguParam is to be used for Research Purposes only and for no other purpose. 
 
