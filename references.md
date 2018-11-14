@@ -14,6 +14,8 @@ http://www.di.ens.fr/~ychen/research/Full_BKZ.pdf
 
 [6] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
 
+[7] https://www.ssi.gouv.fr/uploads/2014/11/RGS_v-2-0_B1.pdf (pp. 51-52)
+
 
 # FHE-related publications authored or co-authored by members of CEA-LIST crypto group
 
