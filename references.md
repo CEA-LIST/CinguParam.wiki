@@ -10,7 +10,7 @@ http://www.di.ens.fr/~ychen/research/Full_BKZ.pdf
 
 [4] Edem Alkim, Léo Ducas, Thomas Pöppelmann, & Peter Schwabe (2016). Post-quantum key exchange - A New Hope. In T. Holz, & S. Savage, 25th USENIX Security Symposium, USENIX Security 16 (pp. 327–343). USENIX Association.
 
-[5]  Bonnoron, Guillaume. A journey towards practical Fully Homomorphic Encryption. PhD Thesis, chapter 5, algorithm 5.9, p.76, 2018.
+[5]  Bonnoron, Guillaume. A journey towards practical Fully Homomorphic Encryption. PhD Thesis, chapter 5, algorithm 5.9, p.76, IMT Atlantique, 2018.
 
 [6] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
 
