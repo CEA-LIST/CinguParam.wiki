@@ -194,10 +194,10 @@ The tool proposes an  incomplete database of parameter sets for B/FV cryptosyste
 * 1≤L≤20 (L refers to the multiplicative depth)
 * Desired security levels: 80, 128, 192, 256. For ANSSI, security must be [at least 100](https://www.ssi.gouv.fr/administration/precautions-elementaires/calculer-la-force-dun-mot-de-passe/).
 * Four BKZ reduction cost models (see [[1]](./References) for additional variants), from the more optimistic to the more pessimistic:
-     * BKZ Enum [[2]] 
-     * BKZ Sieve [[3]]
-     * Core Sieve [[4]]
-     * Q-Core Sieve [[4]]
+     * BKZ Enum [[2]](./References) 
+     * BKZ Sieve [[3]](./References)
+     * Core Sieve [[4]](./References)
+     * Q-Core Sieve [[4]](./References)
 
 Around half of these 320 instances lead to non-practical parameters. There is a gap. That is, estimated security is much bigger (more than
 64 bits) than desired security. This is due to:
