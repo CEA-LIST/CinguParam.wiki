@@ -2,9 +2,15 @@
 
 [1]  Albrecht, Martin R., et al. "Estimate all the {LWE, NTRU} schemes!." (2018).
 
-[2]  Bonnoron, Guillaume. A journey towards practical Fully Homomorphic Encryption. PhD Thesis, chapter 5, algorithm 5.9, p.76, 2018.
+[2] Yuanmi Chen and Phong Q. Nguyen. BKZ 2.0: Better lattice security estimates (Full Version). 2012. http://www.di.ens.fr/~ychen/research/Full_BKZ.pdf
 
-[3] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
+[3] Becker, A., Ducas, L., Gama, N., & Laarhoven, T. (2016). New directions in nearest neighbor searching with applications to lattice sieving. In SODA 2016, (pp. 10–24).
+
+[4] Edem Alkim, Léo Ducas, Thomas Pöppelmann, & Peter Schwabe (2016). Post-quantum key exchange - A New Hope. In T. Holz, & S. Savage, 25th USENIX Security Symposium, USENIX Security 16 (pp. 327–343). USENIX Association.
+
+[5]  Bonnoron, Guillaume. A journey towards practical Fully Homomorphic Encryption. PhD Thesis, chapter 5, algorithm 5.9, p.76, 2018.
+
+[6] Peikert, Chris. "How (not) to instantiate ring-LWE." International Conference on Security and Cryptography for Networks. Springer, Cham, 2016.
 
 
 # FHE-related publications authored or co-authored by members of CEA-LIST crypto group
