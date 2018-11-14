@@ -10,7 +10,8 @@ The LWE-Estimator is updated. In return, CinguParam proposes a script to automat
  
 Keep aware, every update does not necessarily impacts best known attack cost estimation. Also, CinguParam contains a hardcoded database of parameters for [Brakerski/Fan-Vercauteren](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.400.6346&rep=rep1&type=pdf) (B/FV) homomorphic cryptosystem. The parameter sets generated and stored by CinguParam are used by [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques. 
 
-
+CEA employs the LWE-estimator ([commit a2296b8](https://bitbucket.org/malb/lwe-estimator/commits/a2296b8b42a1cbbdc75ac7866f0ed3933972bdff)) AS IS.
+CinguParam is to be used for Research Purposes only and for no other purpose. 
 
 The repository contains three directories, described below:
 * estimateParam
