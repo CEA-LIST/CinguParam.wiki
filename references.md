@@ -2,7 +2,9 @@
 
 [1]  Albrecht, Martin R., et al. "Estimate all the {LWE, NTRU} schemes!." (2018).
 
-[2] Yuanmi Chen and Phong Q. Nguyen. BKZ 2.0: Better lattice security estimates (Full Version). 2012. http://www.di.ens.fr/~ychen/research/Full_BKZ.pdf
+[2] Yuanmi Chen and Phong Q. Nguyen. BKZ 2.0: Better lattice security estimates (Full Version). 2012.
+
+http://www.di.ens.fr/~ychen/research/Full_BKZ.pdf
 
 [3] Becker, A., Ducas, L., Gama, N., & Laarhoven, T. (2016). New directions in nearest neighbor searching with applications to lattice sieving. In SODA 2016, (pp. 10–24).
 
