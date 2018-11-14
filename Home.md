@@ -10,9 +10,6 @@ The LWE-Estimator is updated. In return, CinguParam proposes a script to automat
  
 Keep aware, every update does not necessarily impacts best known attack cost estimation. Also, CinguParam contains a hardcoded database of parameters for [Brakerski/Fan-Vercauteren](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.400.6346&rep=rep1&type=pdf) (B/FV) homomorphic cryptosystem. The parameter sets generated and stored by CinguParam are used by [Cingulata](https://github.com/CEA-LIST/Cingulata), a compiler toolchain and RTE for running C++ programs over encrypted data by means of fully homomorphic encryption techniques. 
 
-CEA employs the LWE-estimator ([commit a2296b8](https://bitbucket.org/malb/lwe-estimator/commits/a2296b8b42a1cbbdc75ac7866f0ed3933972bdff)) AS IS.
-CinguParam is to be used for Research Purposes only and for no other purpose. 
-
 The repository contains three directories, described below:
 * estimateParam
 * generateParam
@@ -209,6 +206,9 @@ Around half of these 320 instances lead to non-practical parameters. There is a 
 ## License ##
 CinguParam is released under the [CeCILL-C](licenseContent) license, a free software license adapted to both international and French legal matters that is fully compatible with the FSF's GNU/LGPL license.
 
+CEA only integrates the LWE-estimator ([commit a2296b8](https://bitbucket.org/malb/lwe-estimator/commits/a2296b8b42a1cbbdc75ac7866f0ed3933972bdff)). It is used AS IS.
+
+CinguParam is to be used for Research Purposes only and for no other purpose. 
 
 ## Contributing ##
 If you would also like to contribute to CinguParam, we welcome any new initiative. So please feel free to make a pull-request and the changes will be merged into the upstream branch, after review, by the awesome admnistrators of the git-hub repository (aka Renaud and Sergiu). As a bare minimum, no update should break any of the existing compiler tests.  Of course, we'll be more than happy to have preliminary discussions on any new contributions.
