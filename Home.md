@@ -190,7 +190,7 @@ Filename contain three input parameters.
 
 The tool proposes an  incomplete database of parameter sets for B/FV cryptosystem with:
 * 1≤L≤20 (L refers to the multiplicative depth)
-* Desired security levels: 80, 128, 192, 256. For ANSSI, security must be [at least 100](https://www.ssi.gouv.fr/administration/precautions-elementaires/calculer-la-force-dun-mot-de-passe/).
+* Desired security levels: 80, 128, 192, 256. For ANSSI, security must be [at least 100](https://www.ssi.gouv.fr/administration/precautions-elementaires/calculer-la-force-dun-mot-de-passe/) [[7]](./References)
 * Four BKZ reduction cost models (see [[1]](./References) for additional variants), from the more optimistic to the more pessimistic:
      * BKZ Enum [[2]](./References) 
      * BKZ Sieve [[3]](./References)
