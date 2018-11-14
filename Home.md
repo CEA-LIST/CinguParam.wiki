@@ -201,7 +201,7 @@ The tool proposes an  incomplete database of parameter sets for B/FV cryptosyste
 
 Around half of these 320 instances lead to non-practical parameters. There is a gap. That is, estimated security is much bigger (more than
 64 bits) than desired security. This is due to:
-* Algorithm choice: inspired from algorithm [[5]](./References) which is **compliant with hardness reduction** (see [[6]](./References)), and for which, error standard deviation is fixed to 2√n 
+* Algorithm choice: derived from algorithm [[5]](./References) which is **compliant with hardness reduction** (see [[6]](./References)), and for which, error standard deviation is fixed to 2√n 
 * Implementation choice: parameters compliant with B/FV in Cingulata, that is, the dimension n and the modulus q are powers of 2.
 
 
