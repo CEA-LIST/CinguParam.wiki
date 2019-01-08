@@ -166,24 +166,31 @@ Filename contain three input parameters.
 * Approximated security level   
 * BKZ reduction model cost 
 * Pathname is in the directory storeParam/\<commit_id\>
-* Filename is \<mult\_depth\>\_\<bkz\_cost\_model\>\_\<approx\_secu\>.xml
+* Filename is \<mult\_depth\>\_\<bkz\_cost\_model\>\_\<approx\_secu\>
 
-### Example:
 
-* Multiplicative depth = 7
-* Approximated security level = 128 
-* BKZ reduction model cost = bkz_enum
-* Commit ID = 0b16750 
-* Generation method = bitsizeinc
-* Pathname is in the directory storeParam/0b16750/
-* Filename is 7_bkz_enum_128.xml
+## Example:
+
+| Parameter                     | Value                 |
+|---                            | ---                   |
+| Multiplicative depth          | `7`                   |
+| Approximated security level   | `128`                 |
+| BKZ reduction model cost      | `bkz_enum`            |
+| Commit id                     | `0b16750`             |
+| Parameter file directory       | `storeParam/0b16750/` |
+| Filename                      | `7_bkz_enum_128`      |
 
 
 ## Notes 
 
-* Approximated security level is 80 for estimation in \[80 120\], 128 for \[120 184\], 192 for \[184 248\], 256 for \[248 312\].
-* Estimated security level against primal uSVP attack is indicated in the xml file. 
-* Other input parameters have default value given in the script genParam.sage.
+| Approximated security level                     | Estimated security range  |
+|---                                              | ---                       |
+|  `80`                                           | `⟦80,120⟧`                |
+| `128`                                           | `⟦120,184⟧`               |
+| `192`                                           | `⟦184,248⟧`               |
+| `256`                                           | `⟦248,312⟧`               |
+
+* Estimated security level against primal uSVP attack is indicated in the parameter file (xml format).
 * genParamObsolete.py is the Python script used in the first version of Cingulata.  
 
 ## Database values
