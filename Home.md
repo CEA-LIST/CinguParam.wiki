@@ -223,7 +223,7 @@ For any issues, feature requests or new ideas, identified bugs and more, please 
 
 CinguParam is to be used for Research Purposes only and for no other purpose. It should not be regarded as a substitute for the recommendations given by accredited certification bodies.
 
-The LWE-estimator ([commit HEAD](https://bitbucket.org/malb/lwe-estimator/commits/HEAD)) is used AS IS in CinguParam by CEA. 
+The LWE-estimator ([commit a2296b8](https://bitbucket.org/malb/lwe-estimator/commits/a2296b8)) is used AS IS in CinguParam by CEA. 
 
 ## Contact ##
 
